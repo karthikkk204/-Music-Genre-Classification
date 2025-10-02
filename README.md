@@ -1,6 +1,6 @@
-# Music Genre Classification MVP
+# Music Genre Classification 
 
-A simple   music genre classification using CNN and RNN on audio spectrograms with a beautiful web interface.
+A simple music genre classification using CNN and RNN on audio spectrograms with a beautiful web interface.
 
 ## Overview
 
@@ -157,3 +157,4 @@ Feel free to contribute by:
 - Improving the UI/UX
 - Adding more audio formats
 - Enhancing visualization features
+
